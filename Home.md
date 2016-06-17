@@ -44,7 +44,7 @@ Pour récupérer le code source de github :
  
 - Aller dans un dossier puis saisir: 
 
-$ git clone https://github.com/grafana/grafana.git
+$ git clone https://github.com/WilliamTalabot/AthenaProject.git
 
  
 - Puis ajouter des fichiers dans le dossier, et pour commiter
@@ -54,6 +54,6 @@ $ git add --all
 
 $ git commit –m « Ton message »
 
-$ git push origin –all
+$ git push origin --all
 
 
