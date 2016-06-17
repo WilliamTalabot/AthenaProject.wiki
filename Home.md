@@ -31,16 +31,17 @@ Dans le terminal:
  
 - Url https://github.com/WilliamTalabot/AthenaProject.git
 
-- Configurer git localement :
+- Configurer git localement: 
 $ git config --global github.user YOUR_USERNAME
 $ git config --global user.email YOUR_EMAIL
+
  
 Pour récupérer le code source de github :
  
-- Aller dans un dossier puis saisir :
+- Aller dans un dossier puis saisir: 
 $ git clone https://github.com/grafana/grafana.git
  
-- Puis ajouter des fichiers dans le dossier, et pour commiter :
+- Puis ajouter des fichiers dans le dossier, et pour commiter: 
 $ git add --all
 $ git commit –m « Ton message »
 $ git push origin –all
